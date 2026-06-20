@@ -28,7 +28,7 @@ jobs:
             rids: "osx-arm64 osx-x64"
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/setup-node@v6
         with:
           node-version: "20"
