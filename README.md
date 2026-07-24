@@ -11,6 +11,8 @@ No more hand-building API requests, and no more collections drifting from code.
 
 **One source in → importable collections for every tool out.**
 
+<img src=".github/media/how-it-works.png" width="900" alt="How reqweave works: language-specific analyzers read your service code into a Universal IR, the variant engine generates request variants per depth setting, and exporters fan out to Postman, OpenAPI, Insomnia, Bruno, Hoppscotch, Thunder Client, and .http" />
+
 > [!NOTE]
 > **Status: functional for ASP.NET Core (REST + minimal APIs), Node/TypeScript
 > (NestJS + Express), Python (FastAPI + Flask), and Java (Spring Boot).**
